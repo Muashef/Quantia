@@ -182,6 +182,9 @@ body {
 }
 
 @media (max-width: 576px) {
+  body {
+  margin: 0;
+}
   .left-text {
     font-size: 2rem;
   }
